@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+html,body{
+    display: grid;
+    height: 100%;
+    place-items: center;
+    background-color:darkslateblue;
+}
+.wrapper{
+    width: 400px;
+    background: darkorange;
+    border-radius: 5px;
+}
+.wrapper .title{
+    line-height: 80px;
+    background: cyan;
+    padding-left: 20px;
+    border-radius: 5px 5px 0 0;
+    font-size: 30px;
+    color:darkolivegreen;
+    font-weight: 600;
+}
+.wrapper form{
+    padding: 30px 25px 25px 25px;
+}
+.wrapper form .row{
+    height: 45px;
+    margin-bottom: 15px;
+    position: relative;
+}
+.wrapper form .row input{
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid lightgrey;
+    padding-left: 20px;
+    font-size: 16px;
+
+}
+.wrapper form .row i{
+    position: absolute;
+    font-size: 18px;
+    background: #16a085;
+    border: 1px solid #16a085;
+    border-radius: 5px 0 0 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.wrapper form .pass{
+    margin-top: -10px;
+    margin-bottom: 15px;
+    text-align: right;
+}
+.wrapper form .button input{
+    color:darkslategray;
+    font-weight: 600;
+    padding-left: 0px;
+    background:#16a085;
+    border: 1px solid #16a085;
+    cursor: pointer;
+}

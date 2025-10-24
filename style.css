@@ -1,68 +1,104 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
-*{
-    margin: 0px;
-    padding: 0px;
+* {
+    margin: 0;      
+    padding: 0;
     box-sizing: border-box;
     font-family: 'Poppins', sans-serif;
 }
-html,body{
-    display: grid;
-    height: 100%;
-    place-items: center;
-    background-color:darkslateblue;
-}
-.wrapper{
-    width: 400px;
-    background: darkorange;
-    border-radius: 5px;
-}
-.wrapper .title{
-    line-height: 80px;
-    background: cyan;
-    padding-left: 20px;
-    border-radius: 5px 5px 0 0;
-    font-size: 30px;
-    color:darkolivegreen;
-    font-weight: 600;
-}
-.wrapper form{
-    padding: 30px 25px 25px 25px;
-}
-.wrapper form .row{
-    height: 45px;
-    margin-bottom: 15px;
-    position: relative;
-}
-.wrapper form .row input{
-    height: 100%;
-    width: 100%;
-    border-radius: 5px;
-    border: 1px solid lightgrey;
-    padding-left: 20px;
-    font-size: 16px;
-
-}
-.wrapper form .row i{
-    position: absolute;
-    font-size: 18px;
-    background: #16a085;
-    border: 1px solid #16a085;
-    border-radius: 5px 0 0 5px;
+body {
     display: flex;
-    align-items: center;
     justify-content: center;
-
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f2f5;
 }
-.wrapper form .pass{
-    margin-top: -10px;
-    margin-bottom: 15px;
-    text-align: right;
+.wrapper {
+    width: 400px;
+    padding: 40px;
+    background:#ffffff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
-.wrapper form .button input{
-    color:darkslategray;
+.title {
+    font-size: 24px;
     font-weight: 600;
-    padding-left: 0px;
-    background:#16a085;
-    border: 1px solid #16a085;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+.row {
+    position: relative;
+    margin-bottom: 20px;
+}
+.row i {
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    color: #999;
+}
+.row input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+.row input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+.pass {
+    text-align: right;
+    margin-bottom: 20px;
+}
+.pass a {
+    color: #007bff;
+    text-decoration: none;
+    font-size: 14px;
+}
+.pass a:hover {
+    text-decoration: underline;
+}
+.row.button input {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
     cursor: pointer;
 }
+.row.button input:hover {
+    background: #0056b3;
+}
+.social-login {
+    text-align: center;
+    margin-top: 20px;
+}
+.social-login p {
+    margin-bottom: 10px;
+    color: #666;
+}
+.social-icons a {
+    margin: 0 10px;
+    color: #666;
+    font-size: 20px;
+    text-decoration: none;
+}
+.social-icons a:hover {
+    color: #007bff;
+}
+.signup-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+.signup-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
